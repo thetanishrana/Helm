@@ -6,3 +6,5 @@ study-data/
 eval-results/
 .playwright-cli/
 demo/out/
+# spikes/agent-e2e wrote a raw trace per run; keep those out (this was its own .gitignore)
+spikes/agent-e2e/**/*.jsonl
