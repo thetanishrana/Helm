@@ -11,7 +11,7 @@
     "ui:check": "node scripts/ui-check.mjs"
   },
   "dependencies": {
-    "ws": "8.18.3"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@playwright/cli": "^0.1.22"
